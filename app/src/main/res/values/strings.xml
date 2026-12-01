@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">KIVIGALAXY</string>
+    <!-- Placeholder for Google Web Client ID. Replace with your actual ID from Firebase console -->
+    <string name="default_web_client_id">YOUR_WEB_CLIENT_ID_HERE</string>
+</resources>

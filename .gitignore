@@ -1,0 +1,54 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Android build and cache files
+.gradle/
+**/build/
+.idea/
+.kotlin/
+
+# Local machine configuration
+local.properties
+
+# Firebase configuration - keep out of Git initially
+**/google-services.json
+
+# Private credentials and signing files
+*.jks
+*.keystore
+keystore.properties
+.env
+.env.*
+**/*service-account*.json
+
+# Crash and temporary logs
+hs_err_pid*.log
+replay_pid*.log
+
+# Native build files
+.externalNativeBuild/
+.cxx/
+captures/
+
+# APK and AAB build outputs
+*.apk
+*.aab
+*.dm
+
+# Android build output directories
+app/debug/
+app/release/
+**/output-metadata.json
